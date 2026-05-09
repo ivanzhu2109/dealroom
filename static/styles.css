@@ -1,0 +1,150 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1120;
+  --panel: #11182b;
+  --panel-2: #18233c;
+  --text: #eef2ff;
+  --muted: #9aa7c7;
+  --accent: #8bd3ff;
+  --accent-2: #4de1a1;
+  --danger: #ff7a90;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(141, 211, 255, 0.16), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(77, 225, 161, 0.12), transparent 22%),
+    var(--bg);
+  color: var(--text);
+}
+
+code, pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+.hero {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: start;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  font-size: 12px;
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: clamp(44px, 8vw, 80px);
+  line-height: 0.92;
+  margin: 0 0 16px;
+}
+
+.lede {
+  max-width: 60ch;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.hero-card,
+.panel {
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03));
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 20px 70px rgba(0,0,0,0.28);
+}
+
+.hero-card {
+  padding: 22px;
+}
+
+.stack {
+  display: grid;
+  gap: 14px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+input,
+button {
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04);
+  color: var(--text);
+  padding: 12px 14px;
+  font: inherit;
+}
+
+button {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #08111f;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.status {
+  min-height: 72px;
+  white-space: pre-wrap;
+  color: var(--muted);
+}
+
+.grid {
+  margin-top: 28px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.panel {
+  padding: 20px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.deal,
+.notification {
+  display: grid;
+  gap: 4px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.notification.read {
+  opacity: 0.6;
+}
+
+.notification.unread strong {
+  color: var(--accent-2);
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+

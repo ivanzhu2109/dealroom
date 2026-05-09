@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DealRoom</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Local sales command center</p>
+          <h1>DealRoom</h1>
+          <p class="lede">Login, see your pipeline, watch risk, and manage touchpoints from a single local service.</p>
+        </div>
+        <div class="hero-card">
+          <h2>Demo login</h2>
+          <p>Use <code>admin / admin123</code>, <code>manager / manager123</code>, or <code>ae / ae123</code>.</p>
+          <form id="login-form" class="stack">
+            <label>
+              Username
+              <input id="username" name="username" autocomplete="username" value="ae" />
+            </label>
+            <label>
+              Password
+              <input id="password" name="password" type="password" autocomplete="current-password" value="ae123" />
+            </label>
+            <button type="submit">Sign in</button>
+          </form>
+          <pre id="login-status" class="status">Waiting for login.</pre>
+        </div>
+      </section>
+
+      <section class="grid" id="dashboard-shell" hidden>
+        <article class="panel">
+          <h2>Pipeline</h2>
+          <pre id="pipeline">Loading...</pre>
+        </article>
+        <article class="panel">
+          <h2>Deals</h2>
+          <div id="deals"></div>
+        </article>
+        <article class="panel">
+          <h2>Notifications</h2>
+          <div id="notifications"></div>
+        </article>
+        <article class="panel">
+          <h2>Access</h2>
+          <pre id="me"></pre>
+        </article>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
