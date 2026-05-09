@@ -1,7 +1,4 @@
-__pycache__/
+target/
+dealroom.sqlite
+**/__pycache__/
 *.pyc
-.pytest_cache/
-data/
-*.sqlite3
-.venv/
-

@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/dealroom-core", "crates/dealroom-server"]
+resolver = "2"
